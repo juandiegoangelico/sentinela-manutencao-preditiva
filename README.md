@@ -3,7 +3,7 @@
 > Pipeline de Ciência de Dados ponta a ponta para prever quebras mecânicas a partir de dados de sensores, desenvolvido como Projeto Avaliativo do Módulo 1 de **Desenvolvimento de IA para Análise Preditiva [T6]**.
 
 **Autor:** _Juan Diego_
-**Vídeo de apresentação:** _[link do Google Drive]_
+**Vídeo de apresentação:** [Assistir no Google Drive](https://drive.google.com/file/d/1u88C5Jk8zaE1Z8FORqQgyV9zFmxV6Ioz/view?usp=sharing)
 
 ---
 
